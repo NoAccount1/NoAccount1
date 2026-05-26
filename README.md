@@ -1,12 +1,12 @@
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=NoAccount1)](https://github.com/NoAccount1)
+![Top Languages](https://ghstats.dev/api/langs?username=NoAccount1)
+
+![Contribution Sparkline](https://ghstats.dev/api/sparkline?username=NoAccount1&days=30&width=320&height=80)
 
 <!---
-👋 Hi i'm a junior web developper (actually not graduated) who loves Angular and generally Google.
+What are you looking for here 👀 ?
 
-All knowledge my is from [StackOverflow](https://stackoverflow.com/) or [StackExchange](https://stackexchange.com/) and i prefer practice than learn.
+Basically a random person thinking waaaay too much for no particular reason
+Toxic relationship with Javascript (I hate it and it's so fun) and low-level programming (it hates me and I love it)
 
-My main project is [Cracked Games](https://github.com/NoAccount1/noaccount1.github.io) which is hosted on FireBase
-
-NoAccount1/NoAccount1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
+Doesn't like Google anymore
 --->
